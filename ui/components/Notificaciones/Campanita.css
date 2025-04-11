@@ -1,0 +1,33 @@
+@import url("../../globals.css");
+
+.campanita-container{
+  padding: 10px;
+  border-radius: 100%;
+  border: var(--main-border);
+  background-color: var(--main-white);
+  box-sizing: border-box;
+  cursor: pointer;
+  width: fit-content;
+  height: fit-content;
+}
+
+.campanita-container:hover{
+  background: var(--main-accent);
+} 
+
+.campanita-container:hover > *{
+  fill: var(--main-white);
+} 
+
+.campanita-active-true{
+  background-color: var(--main-accent) !important;
+}
+
+.campanita-active-true > *{
+  fill: var(--main-white) !important;
+  border: var(--main-accent) !important;
+} 
+
+.campanita{
+  fill: var(--main-accent);
+}

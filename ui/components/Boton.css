@@ -1,0 +1,38 @@
+@import url("../globals.css");
+
+.boton {
+  background-color: var(--main-accent);
+  color: var(--main-white);
+  border: var(--main-border);
+  cursor: pointer;
+  font-size: var(--main-font-size);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: var(--main-transition);
+  height: 100%;
+  padding: 1rem;
+  border-radius: var(--main-border-radius);
+}
+
+.boton:disabled {
+  cursor: not-allowed !important;
+  background-color: var(--main-forbidden);
+  color: var(--main-black);
+}
+
+.boton:disabled:hover {
+  background: var(--main-forbidden);
+}
+
+.boton:hover:not(:disabled) {
+  background-color: var(--main-white);
+  border-color: var(--main-accent);
+  color: var(--main-accent);
+}
+
+.toggle-true {
+  background-color: var(--main-accent) !important;
+  color: var(--main-white) !important;
+  border-color: var(--main-accent) !important;
+}

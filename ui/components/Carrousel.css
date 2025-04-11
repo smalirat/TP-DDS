@@ -1,0 +1,41 @@
+@import url("../globals.css");
+
+.carrousel-div{
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  border: var(--main-border);
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  border-radius: var(--main-border-radius);
+}
+
+.carrousel-img{
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1/1;
+  object-fit:cover;
+  border-radius: var(--main-border-radius);
+}
+
+.carrousel-botonera{
+  position: absolute;
+  justify-content: space-between;
+  width: 90%;
+}
+
+.boton-carrousel{
+  aspect-ratio: 1/1;
+  width: 8%;
+  background-color: var(--main-white);
+  color: var(--main-black);
+  border-radius: 0 !important;
+}
+
+.boton-carrousel:hover{
+  background-color: var(--main-accent) !important;
+  color: var(--main-white) !important;
+  border-color: var(--main-black) !important;
+}

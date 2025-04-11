@@ -1,0 +1,39 @@
+@import url("../../globals.css");
+
+.notificacion-container{
+  display: grid;
+  grid-template-columns: auto auto auto;
+  padding: 1rem;
+  box-sizing: border-box;
+  border: var(--main-border);
+  gap: 2rem;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.notificacion-leida-false{
+  border: solid 2px var(--main-accent);
+  color: var(--main-accent);
+}
+
+.mensaje{
+  width: 100%;
+  overflow: hidden;
+  overflow-wrap: break-word;
+}
+
+.light-color{
+  color: var(--main-black);
+  opacity: 50%;
+}
+
+.div-mensaje-aceptar-rechazar{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.boton-marcar-leida{
+  height: fit-content;
+}

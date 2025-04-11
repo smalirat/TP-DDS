@@ -1,0 +1,72 @@
+@import url("../globals.css");
+
+a {
+  text-decoration: none;
+}
+
+.card-div {
+  color: var(--main-black) !important;
+  text-decoration: none !important;
+  flex: content;
+  flex-direction: column;
+  gap: 10px;
+  border: black solid 1px;
+  border-radius: var(--main-border-radius);
+  padding: 20px;
+  align-items: start;
+  box-sizing: border-box;
+  height: 100%;
+}
+
+.link-card{
+  width: 100%;
+  height: 100%;
+}
+
+.link-card:hover{
+  background-color: var(--main-accent);
+  transition: background 0.5s cubic-bezier(0.165, 0.84, 0.44, 1) ;
+  border-radius: var(--main-border-radius);
+}
+
+.card-div-textos {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.card-carrousel {
+  width: 100%;
+}
+
+.card-div-cabecera {
+  display: block;
+  align-items: baseline;
+  justify-content: space-between;
+  overflow: hidden;
+  width: 100%;
+}
+
+.card-nombre {
+  line-height: 0.9;
+  overflow: visible !important;
+}
+
+.card-direccion {
+  font-size: 12pt;
+  margin-top: 10px !important;
+}
+
+.card-moneda {
+  font-size: 12pt;
+  margin-top: 10%;
+}
+
+.card-texto {
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

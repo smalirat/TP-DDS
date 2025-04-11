@@ -1,0 +1,121 @@
+@import url("../globals.css");
+
+.div-alojamiento-detail-page {
+  display: grid;
+  height: 100%;
+  width: 100%;
+  grid-template-columns: repeat(auto-fit,minmax(500px, 1fr));
+  grid-gap: var(--main-margin);
+  padding: 0 var(--main-margin) 0 var(--main-margin);
+  box-sizing: border-box;
+}
+
+.carrousel-alojamiento-detail {
+  position: relative;
+  box-sizing: border-box;
+}
+
+.columna-1{
+  padding-top: var(--main-margin);
+  grid-column: 1;
+  width: 100%;
+}
+
+.columna-2{
+  display: grid;
+  grid-template-rows: 25% auto auto 25%;
+  grid-gap: var(--main-margin);
+  height: 100%;
+  justify-self: start;
+}
+
+.columna-2 .fila-1{
+  width: 100%;
+  height: 100%;
+  grid-row: 1/2;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: end;
+}
+
+.columna-2 .fila-2{
+  width: 100%;
+  grid-row: 2/3;
+  flex-direction: column;
+}
+
+.columna-2 .fila-3{
+  border: var(--main-border);
+  padding: 20px;
+  grid-row: 3/4;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.columna-2 .fila-4{
+  grid-row: 4/5;
+  display: block;
+  align-content: start;
+  justify-content: start;
+  height: 100%;
+  width: 100%;
+}
+
+.fila-2 > * {
+  display: block;
+}
+
+.div-caracteristicas {
+  margin-bottom: 0.2rem;
+  width: 100%;
+  height: 100%;
+}
+
+.div-alquilar {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  box-sizing: border-box;
+}
+
+.precio {
+  align-self: baseline;
+  color: var(--main-accent);
+  margin: 0;
+  margin-top: var(--main-margin);
+}
+
+h1{
+  font-size: 3rem;
+}
+
+h2{
+  font-size: 2rem;
+}
+
+h4 {
+  font-size: 1.75rem;
+}
+
+p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.nombre-alojamiento, .anfitrion, .caracteristicas{
+  margin: 0;
+}
+
+.boton-alquilar {
+  background-color: var(--main-accent);
+  color: var(--main-white);
+  width: 100%;
+  height: 40px;
+}
+
+.atras-alojamiento-detail{
+  margin-bottom: 15px;
+}

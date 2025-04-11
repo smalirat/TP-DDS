@@ -1,0 +1,6 @@
+export const EstadoReserva = {
+    PENDIENTE: 'PENDIENTE',
+    CONFIRMADA: 'CONFIRMADA',
+    RECHAZADA: 'RECHAZADA',
+    CANCELADA: 'CANCELADA'
+  };

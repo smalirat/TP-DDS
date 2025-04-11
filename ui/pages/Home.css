@@ -1,0 +1,33 @@
+@import url("../globals.css");
+
+.div-home {
+  display: flex;
+  flex-direction: column;
+  padding: var(--main-margin);
+}
+
+.div-alojamientos{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  width: 100%;
+  gap: calc(0.5 * var(--main-margin));
+}
+
+.home-header{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  gap: calc(0.5*var(--main-margin));
+}
+
+.home-searchbar{
+  width: 50%;
+  height: 100%;
+  font-size: 1rem;
+  padding-left: 1rem !important;
+  box-sizing: border-box;
+}
+
+.home-boton-header{
+  height: 100% !important;
+}

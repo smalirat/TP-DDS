@@ -1,0 +1,18 @@
+import { createContext } from "react";
+
+export const ContextoFiltros = createContext({
+  desdePrecio: undefined,
+  hastaPrecio: undefined,
+  desdeFecha: undefined,
+  hastaFecha: undefined,
+  monedaSeleccionada: undefined,
+  maxHuespedes: undefined,
+  caracteristicas: [],
+  setDesdePrecio: () => {},
+  setHastaPrecio: () => {},
+  setDesdeFecha: () => {},
+  setHastaFecha: () => {},
+  setMonedaSeleccionada: () => {},
+  setMaxHuespedes: () => {},
+  setCaracteristicas: () => {},
+});

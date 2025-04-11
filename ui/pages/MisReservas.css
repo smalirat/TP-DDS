@@ -1,0 +1,49 @@
+@import url("../globals.css");
+
+.mis-reservas-page-container{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  padding: var(--main-margin);
+  box-sizing: border-box;
+}
+
+.tabla-reservas{
+  width: 100%;
+}
+
+.reserva{
+  display: flex;
+  border: var(--main-border);
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px;
+  gap: 30px;
+}
+
+.reserva:hover{
+  background-color: var(--main-accent);
+  transition: background 0.5s var(--main-transition)
+}
+
+.mis-reservas-link{cursor: pointer;}
+.mis-reservas-link > *{
+  color: var(--main-black);
+}
+
+.foto-alojamiento-reserva{
+  width: 20%;
+  max-width: 200px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border: var(--main-border) !important;
+}
+
+.estado-reserva-CANCELADA{
+  color: var(--main-danger);
+}
+
+.estado-reserva-CONFIRMADA{
+  color: var(--main-success);
+}

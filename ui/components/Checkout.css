@@ -1,0 +1,52 @@
+/* Estilo específico para react-datepicker cuando se usa inline */
+.checkout-fecha .react-datepicker {
+  width: 100%;
+  display: block;
+  box-sizing: border-box;
+}
+
+.checkout-fecha .react-datepicker__month-container {
+  display: block;
+  width: 100%;
+}
+
+.checkout-fecha .react-datepicker__month {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+
+/* Evita que los días se apilen en una sola línea */
+.checkout-fecha .react-datepicker__week {
+  display: flex;
+  justify-content: space-between;
+}
+
+.checkout-container {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.checkout {
+  background-color: var(--main-white);
+  border: var(--main-border);
+  border-radius: var(--main-border-radius);
+  padding: 40px;
+  width: 100%;
+  max-width: 500px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  box-sizing: border-box;
+}

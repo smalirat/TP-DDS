@@ -1,0 +1,68 @@
+@import url("../globals.css");
+
+.div-filter-menu{
+  position: absolute;
+  top: 100%;
+  right: 0;
+  display: grid;
+  border: var(--main-border);
+  gap: 40px;
+  padding: calc(0.5*var(--main-margin));
+  z-index: 5;
+  background-color: var(--main-white);
+}
+
+.div-filter-menu > * {
+  display: block;
+  width: 100%;
+}
+
+.div-desde-fecha, .div-hasta-fecha,
+.div-desde-precio, .div-hasta-precio,
+.div-max-huespedes,
+.div-caracteristicas > *, .monedas > * {
+  display: flex;
+  gap: calc(0.2*var(--main-margin));
+}
+
+.div-desde-fecha, .div-hasta-fecha,
+.div-desde-precio, .div-hasta-precio, s{
+  width: 100%;
+}
+
+.div-precio{
+  display: flex;
+  flex-direction: column;
+  gap: calc(0.2*var(--main-margin));
+}
+
+.div-fecha, .div-rango-precio{
+  display: flex;
+}
+
+.monedas{
+  display: flex;
+  justify-content: space-between;
+  border: var(--main-border);
+  height: fit-content;
+  width: fit-content;
+  padding: 10px;
+}
+
+.div-filter-menu hr{
+  border: 0;
+  border-top: var(--main-border);
+  margin: 0;
+}
+
+.input-precio{
+  width: 100%
+}
+
+.div-precio-min-max{
+  width: 100%;
+}
+
+.div-max-huespedes{
+  justify-content: space-between;
+}

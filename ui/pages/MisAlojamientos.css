@@ -1,0 +1,50 @@
+@import url("../globals.css");
+
+.mis-alojamientos-page-container{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  padding: var(--main-margin);
+  box-sizing: border-box;
+}
+
+.tabla-mis-alojamientos{
+  width: 100%;
+}
+
+.alojamiento{
+  display: flex;
+  border: var(--main-border);
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px;
+  gap: 30px;
+}
+
+.alojamiento:hover{
+  background-color: var(--main-accent);
+  transition: var(--main-transition);
+}
+
+.mis-alojamientos-link{cursor: pointer}
+.mis-alojamientos-link > *{
+  color: var(--main-black);
+}
+
+.foto-alojamiento-mis-alojamientos{
+  width: 20%;
+  max-width: 200px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border: var(--main-border);
+}
+
+.contenedor-reservas-mis-alojamientos{
+  display: flex;
+  flex-direction: column;
+}
+
+.p-cancelada-mis-alojamientos{
+  color: var(--main-danger);
+}

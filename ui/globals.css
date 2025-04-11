@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Sixtyfour+Convergence&display=swap');
+
+:root{
+  --main-white: #ffffff;
+  --main-black: #000000;
+  --main-accent: #6797ff;
+  --main-danger: #fa0000;
+  --main-success: #009900;
+  --main-forbidden: repeating-linear-gradient(
+    -135deg,
+    var(--main-danger),
+    var(--main-danger) 10%,
+    var(--main-white) 10%,
+    var(--main-white) 20%
+    );
+  --main-border: solid 1px var(--main-black);
+  --main-border-radius: 10px;
+  --main-font-family: "Roboto Mono";
+
+  /*Variables de estilo para textos*/
+  --main-text-font-size: 1rem;
+  --main-text-font-weight: 300;
+
+  --main-transition: background 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+
+  --main-margin: 4vw;
+}
+
+::selection{
+  background-color: var(--main-accent);
+  color: var(--main-white);
+}
+
+* {
+  font-family: var(--main-font-family);
+}
+
+html, body{
+  margin: 0;
+}
